@@ -4,10 +4,14 @@ Create an offline bundle for the latest minknow release.
 
 ## Requirements
 
-On remote computer ensure it is connected to the internet and has about 8 GB of storage space available.
+On remote computer ensure:
+- Is running a flavour of Ubuntu (e.g. Ubuntu 24.04)
+- is connected to the internet, 
+- and has about 8 GB of storage space available.
 
 ```
-apt install docker.io make
+apt update -y 
+apt install -y docker.io make git
 ```
 
 ## Usage:
